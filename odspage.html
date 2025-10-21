@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="odspage.css">
+    <title>ODS</title>
+
+    <link rel="shortcut icon" href="image-removebg-preview.png" type="image/x-icon" />
+</head>
+
+<body class="font-sans">
+    <!-- 
+        ============================================================
+        PARTE 1: HEADER (CABEÇALHO E BARRA DE NAVEGAÇÃO)
+        ============================================================
+    -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-container">
+                <div class="logo-icon">
+                    <img src="image-removebg-preview.png" alt="Logo Projeto SEDER">
+                </div>
+                <h1 class="logo-title">
+                    PROJETO SEDER
+                </h1>
+            </div>
+
+            <nav class="nav-desktop" id="desktop-nav">
+                <a href="#" class="nav-link">HOME</a>
+                <a href="#" class="nav-link">SOBRE NÓS</a>
+                <a href="#" class="nav-link active">SOBRE AS ODS</a>
+                <a href="#" class="nav-link">CURSOS</a>
+                <a href="#" class="nav-link">ÁREA EMPRESAS</a>
+                <a href="bibliografiapage.html" class="nav-link">BIBLIOGRAFIA</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Menu" onclick="toggleMenu()">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div class="nav-mobile" id="mobile-menu">
+            <a href="#">HOME</a>
+            <a href="#">SOBRE NÓS</a>
+            <a href="#" class="active">SOBRE AS ODS</a>
+            <a href="#">CURSOS</a>
+            <a href="#">ÁREA EMPRESAS</a>
+            <a href="#">BIBLIOGRAFIA</a>
+        </div>
+    </header>
+
+    <!-- 
+        ============================================================
+        PARTE 2: MAIN (CONTEÚDO PRINCIPAL)
+        ============================================================
+    -->
+    <main>
+        
+        <section class="hero section-padding">
+            <div class="section-container hero-content">
+                
+                <div class="hero-text">
+                    <h2 class="hero-heading">
+                        Qualificação que <span class="text-seder-red">Transforma</span> Vidas.
+                    </h2>
+                    
+                    <p class="hero-typed-text">
+                        <span id="typed-text"></span>
+                    </p>
+
+                    <p class="hero-description">
+                        O Projeto SEDER alinha suas iniciativas com os Objetivos de Desenvolvimento Sustentável (ODS) da ONU, focando na transformação social e econômica das comunidades periféricas de São Paulo.
+                    </p>
+                    <a href="#ods-details" class="hero-button">
+                        Detalhes das Ações ODS
+                    </a>
+                </div>
+
+                <div class="hero-image-container">
+                    <img src="unnamed.jpg" alt="Ambiente de Capacitação do Projeto SEDER - Pessoas em atividade">
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="section-container">
+                <h2 class="section-title">
+                    Nossas Metas: <span class="text-seder-red">ODS</span> Utilizadas
+                </h2>
+
+                <div class="ods-grid-container">
+                    
+                    <div class="ods-card">
+                        <div class="ods-icon-wrapper">
+                             <img src="01_1.png" alt="ODS 1: Erradicação da Pobreza">
+                        </div>
+                        <span class="ods-number">ODS 1</span>
+                        <p class="ods-subtitle">Erradicação da Pobreza</p>
+                    </div>
+                    
+                    <div class="ods-card">
+                        <div class="ods-icon-wrapper">
+                             <img src="04_0.png" alt="ODS 4: Educação de Qualidade">
+                        </div>
+                        <span class="ods-number">ODS 4</span>
+                        <p class="ods-subtitle">Educação de Qualidade</p>
+                    </div>
+
+                    <div class="ods-card">
+                        <div class="ods-icon-wrapper">
+                             <img src="08_0.png" alt="ODS 8: Emprego Digno">
+                        </div>
+                        <span class="ods-number">ODS 8</span>
+                        <p class="ods-subtitle">Trabalho Decente e Crescimento Econômico</p>
+                    </div>
+
+                    <div class="ods-card">
+                        <div class="ods-icon-wrapper">
+                             <img src="10_0.png" alt="ODS 10: Redução das Desigualdades">
+                        </div>
+                        <span class="ods-number">ODS 10</span>
+                        <p class="ods-subtitle">Redução das Desigualdades</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ods-details" class="ods-details-section section-padding">
+            <div class="section-container">
+                <h2 class="section-title">
+                    Detalhes das <span class="text-seder-red">Ações ODS</span>
+                </h2>
+
+                <div class="ods-details-grid">
+                    <div class="detail-card border-ods-1">
+                        <h3>ODS 1 | Erradicação da Pobreza</h3>
+                        <p class="subtitle">ERRADICAR A POBREZA EM TODAS AS SUAS FORMAS, EM TODOS OS LUGARES</p>
+                        <p>
+                            Nossa atuação é um caminho direto para o ODS 1. Ao proporcionar <strong>formação profissional</strong> de qualidade para a população de baixa renda e garantir caminhos para um <strong>emprego digno</strong>, 
+                            o PROJETO SEDER ataca a raiz da pobreza, aumentando o acesso a recursos econômicos e diminuindo a proporção de pessoas em situação de vulnerabilidade.
+                        </p>
+                    </div>
+
+                    <div class="detail-card border-ods-4">
+                        <h3>ODS 4 | Educação de Qualidade</h3>
+                        <p class="subtitle">ASSEGURAR A EDUCAÇÃO INCLUSIVA E EQUITATIVA E DE QUALIDADE...</p>
+                        <p>
+                            O coração do Projeto SEDER é o ensino. Focamos em aumentar o número de jovens e adultos com <strong>competências técnicas e profissionais relevantes</strong>, incluindo aquelas para o empreendedorismo. 
+                            Nossos cursos de curta duração são desenhados para serem acessíveis, inclusivos e de altíssima relevância para o mercado de trabalho atual.
+                        </p>
+                    </div>
+
+                    <div class="detail-card border-ods-8">
+                        <h3>ODS 8 | Trabalho Decente e Crescimento Econômico</h3>
+                        <p class="subtitle">PROMOVER O CRESCIMENTO ECONÔMICO SUSTENTADO, INCLUSIVO E SUSTENTÁVEL...</p>
+                        <p>
+                            Não apenas ensinamos, mas garantimos a empregabilidade. Nosso Produto B, com mentorias e parcerias com empresas, visa garantir um <strong>trabalho decente</strong> que assegure renda justa, segurança e proteção social. 
+                            Contribuímos para o crescimento econômico ao injetar mão-de-obra qualificada no mercado de São Paulo.
+                        </p>
+                    </div>
+
+                    <div class="detail-card border-ods-10">
+                        <h3>ODS 10 | Redução das Desigualdades</h3>
+                        <p class="subtitle">REDUZIR A DESIGUALDADE DENTRO DOS PAÍSES E ENTRE ELES.</p>
+                        <p>
+                            Ao focar intencionalmente na população de <strong>baixa renda e periférica de São Paulo</strong>, o SEDER trabalha diretamente na promoção da <strong>inclusão social, econômica e política</strong> de grupos que historicamente são marginalizados. 
+                            A qualificação profissional é a ferramenta mais eficaz para reverter o ciclo da desigualdade.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 
+        ============================================================
+        PARTE 3: FOOTER (RODAPÉ)
+        ============================================================
+    -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 PROJETO SEDER. Uma Iniciativa UNI ÍTALO.</p>
+            <p class="mt-1"> Desenvolvimento: FELIPE FAÇANHA, JUAN MIQUÉIAS, MARIA EDUARDA, WESLEY SILVA. </p>
+        </div>
+    </footer>
+
+    <!-- 
+        ============================================================
+        PARTE 4: SCRIPTS (LÓGICA JAVASCRIPT)
+        ============================================================
+    -->
+    <script>
+        /**
+         * Lógica para Navegação Mobile
+         * Abre e fecha o menu dropdown
+         */
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            // Altera a propriedade display entre 'block' e 'none'
+            menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+        }
+
+        /**
+         * Efeito de Digitação (Typed Text)
+         * Controla a digitação e apagamento sequencial das palavras
+         */
+        const texts = ["Qualificação", "Empregabilidade", "Inclusão Social"];
+        let textIndex = 0;
+        let charIndex = 0;
+        const speed = 100; // Velocidade de digitação (ms)
+        const delay = 1500; // Tempo de pausa entre os textos (ms)
+
+        function type() {
+            const typedTextElement = document.getElementById('typed-text');
+            if (!typedTextElement) return;
+
+            if (charIndex < texts[textIndex].length) {
+                // Digita o próximo caractere
+                typedTextElement.textContent += texts[textIndex].charAt(charIndex);
+                charIndex++;
+                setTimeout(type, speed);
+            } else {
+                // Terminou de digitar, espera e começa a apagar
+                setTimeout(erase, delay);
+            }
+        }
+
+        function erase() {
+            const typedTextElement = document.getElementById('typed-text');
+            if (!typedTextElement) return;
+
+            if (charIndex > 0) {
+                // Apaga o último caractere
+                typedTextElement.textContent = texts[textIndex].substring(0, charIndex - 1);
+                charIndex--;
+                setTimeout(erase, speed / 2); // Apaga mais rápido
+            } else {
+                // Terminou de apagar, move para o próximo texto
+                textIndex = (textIndex + 1) % texts.length;
+                setTimeout(type, 500); // Pequena pausa antes de começar a digitar o novo texto
+            }
+        }
+
+        // Inicia o efeito de digitação quando a página carrega
+        window.onload = function() {
+            type();
+        };
+
+    </script>
+</body>
+</html>

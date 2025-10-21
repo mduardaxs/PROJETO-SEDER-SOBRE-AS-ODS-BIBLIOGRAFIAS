@@ -1,0 +1,275 @@
+        /*
+         * ==========================================================
+         * VARIÁVEIS CSS (Paleta de Cores)
+         * ==========================================================
+        */
+        :root {
+            --seder-red: #DF1E25;
+            --seder-dark: #111111;
+            --seder-mid: #222222;
+            --seder-light: #F8F8F8;
+            --font-sans: 'Inter', sans-serif;
+            --font-heading: 'Poppins', sans-serif;
+        }
+        /*
+         * ==========================================================
+         * ESTILOS GLOBAIS E RESET BÁSICO
+         * ==========================================================
+         */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            font-family: var(--font-sans);
+            color: var(--seder-light);
+            background-color: var(--seder-dark);
+        }
+
+        main {
+            flex-grow: 1;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.3s ease;
+        }
+        /*
+         * ==========================================================
+         * HEADER E NAVEGAÇÃO
+         * ==========================================================
+         */
+        .header {
+            background-color: var(--seder-dark);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            border-bottom: 1px solid var(--seder-mid);
+        }
+
+        .header-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .logo-title {
+            color: var(--seder-light);
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            font-family: var(--font-heading);
+        }
+
+        /* Navegação Desktop */
+        .nav-desktop {
+            display: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-link {
+            color: var(--seder-light);
+            font-weight: 500;
+            padding-bottom: 0.25rem;
+            position: relative;
+        }
+
+        .nav-link:hover {
+            color: var(--seder-red);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--seder-red);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Destaque da Página Atual (BIBLIOGRAFIA) */
+        .nav-link.active {
+            color: var(--seder-red);
+            font-weight: 600;
+        }
+
+        .nav-link.active::after {
+            width: 100%;
+        }
+        
+        /* Botão Mobile */
+        .menu-toggle {
+            color: var(--seder-light);
+            background: none;
+            border: none;
+            cursor: pointer;
+            outline: none;
+            padding: 0.5rem;
+        }
+
+        .menu-toggle svg {
+            width: 1.75rem;
+            height: 1.75rem;
+        }
+
+        /* Menu Dropdown Mobile */
+        .nav-mobile {
+            display: none;
+            background-color: var(--seder-dark);
+            border-top: 1px solid var(--seder-mid);
+            padding-bottom: 0.5rem;
+        }
+
+        .nav-mobile a {
+            display: block;
+            padding: 0.75rem 1rem;
+            color: var(--seder-light);
+            transition: background-color 0.15s ease;
+        }
+
+        .nav-mobile a:hover {
+            background-color: var(--seder-mid);
+        }
+
+        .nav-mobile a.active {
+            color: var(--seder-red);
+            border-left: 4px solid var(--seder-red);
+            font-weight: 600;
+        }
+
+        /* Media Query para Desktop (Telas maiores que 768px - md: ) */
+        @media (min-width: 768px) {
+            .nav-desktop {
+                display: flex;
+            }
+            .menu-toggle {
+                display: none;
+            }
+        }
+        /*
+         * ==========================================================
+         * SEÇÃO BIBLIOGRAFIA
+         * ==========================================================
+         */
+        .section-padding {
+            padding: 5rem 0;
+        }
+        
+        .section-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        
+        .section-title {
+            font-size: 2.25rem;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 3rem;
+            font-family: var(--font-heading);
+            color: var(--seder-light);
+        }
+        
+        .section-title span {
+            color: var(--seder-red);
+        }
+        
+        .bibliography-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .bibliography-item {
+            font-size: 1rem;
+            line-height: 1.6;
+            padding: 1rem;
+            border-left: 3px solid var(--seder-red);
+            background-color: var(--seder-mid);
+            border-radius: 0 0.5rem 0.5rem 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+            color: #ddd;
+            transition: all 0.2s ease;
+        }
+        
+        .bibliography-item:hover {
+            background-color: #333;
+            transform: translateX(4px);
+            box-shadow: 0 4px 8px rgba(223, 30, 37, 0.2);
+        }
+        
+        .bibliography-item strong {
+            font-weight: 700;
+            color: var(--seder-light);
+        }
+        
+        .bibliography-item em {
+            font-style: italic;
+            color: var(--seder-red);
+        }
+        /*
+         * ==========================================================
+         * FOOTER
+         * ==========================================================
+         */
+        .footer {
+            background-color: var(--seder-dark);
+            color: #999;
+            padding: 1.5rem 0;
+            border-top: 1px solid var(--seder-mid);
+        }
+
+        .footer-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 0.875rem;
+        }
+
+        .footer-content p {
+            margin-top: 0.25rem;
+        }
